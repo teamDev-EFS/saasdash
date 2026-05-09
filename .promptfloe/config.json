@@ -1,0 +1,15 @@
+{
+  "version": 1,
+  "generator": "promptfloe",
+  "generatedAt": "2026-05-09T10:05:30.789Z",
+  "project": {
+    "name": "saasdash",
+    "framework": "react",
+    "chatId": null
+  },
+  "repo": "teamDev-EFS/saasdash",
+  "urls": {
+    "app": "https://promptfloe.com",
+    "docs": "https://docs.promptfloe.com"
+  }
+}
